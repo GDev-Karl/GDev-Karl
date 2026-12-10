@@ -40,6 +40,12 @@
 
 
 
+# 🛠️ Projects
+
+**[Yalda](https://www.karlgerard.com/en/projects/yalda/)** · A [Rihen Universe](https://github.com/Rihen-Universe) product ([rihen-universe.com](https://rihen-universe.com)), in development\
+Transport for elderly people, booked by a relative. I built the client app, the driver app and the admin back-office, and co-built the Django API with one other developer.\
+`Flutter` `Next.js` `Django REST` `PostGIS` `WebSockets`
+
 # 🚀 Languages, Frameworks, Databases & Game Engines
 
 <table align="center">
